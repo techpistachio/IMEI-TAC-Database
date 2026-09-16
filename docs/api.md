@@ -18,13 +18,12 @@ Do not send API keys in query strings.
 
 ## Rate limits
 
-Recommended default limits:
+Default rate limits:
 
-- 5 requests per minute per API key
-- 20 requests per minute per IP
-- 1,000 requests per day per API key
-
-You can tune these limits by plan.
+- **Free approved API key**: 3 requests per hour per API key
+- **Public Web Demo**: 5 IMEI checks total per demo session (no per-hour limit on lookups)
+- **IP burst protection**: 20 requests per minute per IP
+- **Paid API keys**: Customizable by plan (e.g., 60–300+ requests per minute)
 
 ## Endpoints
 
