@@ -76,7 +76,7 @@ Example not found response:
   "success": false,
   "error": {
     "code": "TAC_NOT_FOUND",
-    "message": "Unable to check device at the moment. Please try your free check again in 24–48 hours—our device database is updated regularly."
+    "message": "Unable to check device at the moment. Please try your check again in 24–48 hours as device records are updated regularly."
   }
 }
 ```

@@ -116,7 +116,7 @@
               "value": "application/json"
             }
           ],
-          "body": "{\n  \"success\": false,\n  \"error\": {\n    \"code\": \"TAC_NOT_FOUND\",\n    \"message\": \"Unable to check device at the moment. Please try your free check again in 24–48 hours—our device database is updated regularly.\"\n  }\n}"
+          "body": "{\n  \"success\": false,\n  \"error\": {\n    \"code\": \"TAC_NOT_FOUND\",\n    \"message\": \"Unable to check device at the moment. Please try your check again in 24–48 hours as device records are updated regularly.\"\n  }\n}"
         }
       ]
     }

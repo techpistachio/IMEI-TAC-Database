@@ -89,7 +89,7 @@ Recommended response:
 ```json
 {
   "success": false,
-  "error": "Unable to check device at the moment. Please try your free check again in 24–48 hours—our device database is updated regularly."
+  "error": "Unable to check device at the moment. Please try your check again in 24–48 hours as device records are updated regularly."
 }
 ```
 
